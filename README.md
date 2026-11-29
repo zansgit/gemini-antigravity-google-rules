@@ -45,32 +45,38 @@ RULE-SET,https://raw.githubusercontent.com/zansgit/gemini-antigravity-google-rul
 
 更新：2026-11-29。
 
-## 挖矿流量：不要走自建 VPS 节点
+## 不要走自建 VPS 节点的流量
 
-- `mining-no-selfbuilt.yaml` — Clash / Mihomo rule-provider，927 条
-- `mining-no-selfbuilt.list` — Surge / Quantumult X / Loon RULE-SET，927 条
+- `no-selfbuilt-vps.yaml` — Clash / Mihomo rule-provider，14503 条
+- `no-selfbuilt-vps.list` — Surge / Quantumult X / Loon RULE-SET，14503 条
 
-背景：2026-11-29 台湾自建节点因为 Kryptex 挖矿流量从它出口，被 GCP 以挖矿为由暂停。把这份规则放在通用代理规则前面，策略 DIRECT，挖矿流量就直连，不再经过自己的 VPS。
+背景：2026-11-29 台湾自建节点因为 Kryptex 挖矿流量从它出口，被 GCP 以挖矿为由暂停。Google 对自建节点上的挖矿、BT/盗版（DMCA 投诉）、钓鱼/木马/诈骗流量都会封号。把这份规则放在通用代理规则前面，策略 DIRECT，这些流量就直连，不再经过自己的 VPS。
+
+包含五类：挖矿 927 条（Kryptex、NiceHash、矿池）、BT/PT 站点与 Tracker 2820 条、盗版流媒体 2154 条、勒索软件 1904 条、诈骗 8527 条。
+
+没放进去的：钓鱼 19 万条、木马 265 万条、欺诈 28 万条——体量太大，钓鱼/木马域名每天新增几万个、几天就过期，静态清单跟不上；垃圾邮件走不了域名（GCP 默认封 25 端口）；扫描/DDoS/爆破是行为不是域名，清单防不住，别拿这些工具走节点就行。
 
 用法（Mihomo，放在通用代理规则之前）：
 
 ```yaml
 rule-providers:
-  mining-direct:
+  no-selfbuilt:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/zansgit/gemini-antigravity-google-rules/main/mining-no-selfbuilt.yaml"
-    path: ./rules/mining-direct.yaml
+    url: "https://raw.githubusercontent.com/zansgit/gemini-antigravity-google-rules/main/no-selfbuilt-vps.yaml"
+    path: ./rules/no-selfbuilt.yaml
     interval: 86400
 rules:
-  - RULE-SET,mining-direct,DIRECT
+  - RULE-SET,no-selfbuilt,DIRECT
 ```
 
 Surge / Quantumult X / Loon：
 
 ```
-RULE-SET,https://raw.githubusercontent.com/zansgit/gemini-antigravity-google-rules/main/mining-no-selfbuilt.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/zansgit/gemini-antigravity-google-rules/main/no-selfbuilt-vps.list,DIRECT
 ```
 
-来源：imbytecat 的矿池清单 + NoCoin 列表 + Kryptex、NiceHash 等手工补的重点矿池。交易所、浏览器、钱包不在里面（不是挖矿）。
+注意：BT/盗版站进了 DIRECT，在家直连很多打不开（GFW 拦），这是保节点要付的代价；如果觉得碍事，可以把这份的策略改成只走机场节点组。
+
+来源：挖矿（imbytecat 矿池清单 + NoCoin + 手工核心）、BT/PT（Blocklist Project torrent 清单 + blackmatrix7 PrivateTracker）、盗版/勒索/诈骗（Blocklist Project）。交易所、浏览器、钱包、Google 服务不在里面。
