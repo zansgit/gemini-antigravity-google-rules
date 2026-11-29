@@ -44,3 +44,33 @@ RULE-SET,https://raw.githubusercontent.com/zansgit/gemini-antigravity-google-rul
 已合并去重；`DOMAIN-KEYWORD` 全删（误伤大）；Gemini / Antigravity 大部分域名落在 `google.com` / `googleapis.com` 后缀里，AI 段只留 14 条覆盖不到的专属域（`gemini.google`、`antigravity.google`、`deepmind.*` 等）。
 
 更新：2026-11-29。
+
+## 挖矿流量：不要走自建 VPS 节点
+
+- `mining-no-selfbuilt.yaml` — Clash / Mihomo rule-provider，927 条
+- `mining-no-selfbuilt.list` — Surge / Quantumult X / Loon RULE-SET，927 条
+
+背景：2026-11-29 台湾自建节点因为 Kryptex 挖矿流量从它出口，被 GCP 以挖矿为由暂停。把这份规则放在通用代理规则前面，策略 DIRECT，挖矿流量就直连，不再经过自己的 VPS。
+
+用法（Mihomo，放在通用代理规则之前）：
+
+```yaml
+rule-providers:
+  mining-direct:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/zansgit/gemini-antigravity-google-rules/main/mining-no-selfbuilt.yaml"
+    path: ./rules/mining-direct.yaml
+    interval: 86400
+rules:
+  - RULE-SET,mining-direct,DIRECT
+```
+
+Surge / Quantumult X / Loon：
+
+```
+RULE-SET,https://raw.githubusercontent.com/zansgit/gemini-antigravity-google-rules/main/mining-no-selfbuilt.list,DIRECT
+```
+
+来源：imbytecat 的矿池清单 + NoCoin 列表 + Kryptex、NiceHash 等手工补的重点矿池。交易所、浏览器、钱包不在里面（不是挖矿）。
