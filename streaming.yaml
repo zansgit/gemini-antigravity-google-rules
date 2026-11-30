@@ -1,0 +1,53 @@
+# 流媒体分流规则（Clash / Mihomo 用）
+# 来源：人工整理的主流海外流媒体服务域名
+# 用法（Mihomo rule-provider）：见 ai.yaml 同款格式，url 换成 streaming.yaml
+# 规则中引用：RULE-SET,streaming,🇯🇵 日本
+# 2026-11-30
+
+payload:
+  # Netflix
+  - DOMAIN-SUFFIX,netflix.com
+  - DOMAIN-SUFFIX,netflix.net
+  - DOMAIN-SUFFIX,nflxext.com
+  - DOMAIN-SUFFIX,nflximg.net
+  - DOMAIN-SUFFIX,nflxvideo.net
+  # Disney+
+  - DOMAIN-SUFFIX,disneyplus.com
+  - DOMAIN-SUFFIX,disney-plus.net
+  - DOMAIN-SUFFIX,disneyplus.bn5x.net
+  # HBO Max
+  - DOMAIN-SUFFIX,max.com
+  - DOMAIN-SUFFIX,hbomax.com
+  # Hulu
+  - DOMAIN-SUFFIX,hulu.com
+  - DOMAIN-SUFFIX,huluim.com
+  # Amazon Prime Video
+  - DOMAIN-SUFFIX,primevideo.com
+  - DOMAIN-SUFFIX,amazonvideo.com
+  # Apple TV+
+  - DOMAIN-SUFFIX,tv.apple.com
+  # Spotify
+  - DOMAIN-SUFFIX,spotify.com
+  - DOMAIN-SUFFIX,scdn.co
+  # YouTube Music / YouTube（主站已在 google-ai 规则里）
+  - DOMAIN-SUFFIX,music.youtube.com
+  # Paramount+
+  - DOMAIN-SUFFIX,paramountplus.com
+  # Peacock
+  - DOMAIN-SUFFIX,peacocktv.com
+  # Discovery+
+  - DOMAIN-SUFFIX,discoveryplus.com
+  # Crunchyroll
+  - DOMAIN-SUFFIX,crunchyroll.com
+  # Twitch
+  - DOMAIN-SUFFIX,twitch.tv
+  - DOMAIN-SUFFIX,ttvnw.net
+  # Vimeo
+  - DOMAIN-SUFFIX,vimeo.com
+  # Dailymotion
+  - DOMAIN-SUFFIX,dailymotion.com
+  # TikTok（海外版）
+  - DOMAIN-SUFFIX,tiktok.com
+  - DOMAIN-SUFFIX,tiktokcdn.com
+  - DOMAIN-SUFFIX,byteoversea.com
+  - DOMAIN-SUFFIX,musical.ly

@@ -1,0 +1,22 @@
+# Telegram 分流规则（Clash / Mihomo 用）
+# 来源：Telegram 官方域名与 IP 段
+# 用法（Mihomo rule-provider）：见 ai.yaml 同款格式，url 换成 telegram.yaml
+# 规则中引用：RULE-SET,telegram,🇯🇵 日本
+# 注意：IP 段不写策略，跟随 RULE-SET 指定的组走代理
+# 2026-11-30
+
+payload:
+  - DOMAIN-SUFFIX,telegram.org
+  - DOMAIN-SUFFIX,telegram.me
+  - DOMAIN-SUFFIX,t.me
+  - DOMAIN-SUFFIX,telegra.ph
+  - DOMAIN-SUFFIX,telegram-cdn.org
+  - IP-CIDR,91.108.4.0/22,no-resolve
+  - IP-CIDR,91.108.8.0/22,no-resolve
+  - IP-CIDR,91.108.12.0/22,no-resolve
+  - IP-CIDR,91.108.16.0/22,no-resolve
+  - IP-CIDR,91.108.56.0/22,no-resolve
+  - IP-CIDR,149.154.160.0/20,no-resolve
+  - IP-CIDR,149.154.164.0/22,no-resolve
+  - IP-CIDR,149.154.168.0/22,no-resolve
+  - IP-CIDR,149.154.172.0/22,no-resolve

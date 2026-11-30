@@ -1,0 +1,105 @@
+# AI 国外网站分流规则（Clash / Mihomo 用）
+# 来源：人工整理的主流海外 AI 服务域名
+# 用法（Mihomo rule-provider）：
+#   rule-providers:
+#     ai:
+#       type: http
+#       behavior: classical
+#       format: yaml
+#       url: "https://raw.githubusercontent.com/zansgit/gemini-antigravity-google-rules/main/ai.yaml"
+#       path: ./rules/ai.yaml
+#       interval: 86400
+# 规则中引用：RULE-SET,ai,🇯🇵 日本
+# 2026-11-30
+
+payload:
+  # OpenAI / ChatGPT
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
+  - DOMAIN-SUFFIX,openai.azure.com
+  # Anthropic / Claude
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
+  # Google AI（Gemini 已在 google-ai 规则里，这里不重复）
+  # Microsoft Copilot
+  - DOMAIN-SUFFIX,copilot.microsoft.com
+  # Meta AI
+  - DOMAIN-SUFFIX,meta.ai
+  # xAI / Grok
+  - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,grok.com
+  # Perplexity
+  - DOMAIN-SUFFIX,perplexity.ai
+  # Midjourney
+  - DOMAIN-SUFFIX,midjourney.com
+  # Stability AI
+  - DOMAIN-SUFFIX,stability.ai
+  # Leonardo AI
+  - DOMAIN-SUFFIX,leonardo.ai
+  # Runway
+  - DOMAIN-SUFFIX,runwayml.com
+  # Character AI
+  - DOMAIN-SUFFIX,character.ai
+  # Mistral AI
+  - DOMAIN-SUFFIX,mistral.ai
+  # Cohere
+  - DOMAIN-SUFFIX,cohere.com
+  - DOMAIN-SUFFIX,cohere.ai
+  # Hugging Face
+  - DOMAIN-SUFFIX,huggingface.co
+  # Replicate
+  - DOMAIN-SUFFIX,replicate.com
+  # Together AI
+  - DOMAIN-SUFFIX,together.ai
+  - DOMAIN-SUFFIX,together.xyz
+  # Fireworks AI
+  - DOMAIN-SUFFIX,fireworks.ai
+  # Groq
+  - DOMAIN-SUFFIX,groq.com
+  # OpenRouter
+  - DOMAIN-SUFFIX,openrouter.ai
+  # DeepSeek
+  - DOMAIN-SUFFIX,deepseek.com
+  # Poe
+  - DOMAIN-SUFFIX,poe.com
+  # Cursor
+  - DOMAIN-SUFFIX,cursor.com
+  - DOMAIN-SUFFIX,cursor.sh
+  # v0 / Vercel AI
+  - DOMAIN-SUFFIX,v0.dev
+  # Bolt / StackBlitz
+  - DOMAIN-SUFFIX,bolt.new
+  - DOMAIN-SUFFIX,stackblitz.com
+  # Replit
+  - DOMAIN-SUFFIX,replit.com
+  # Notion AI
+  - DOMAIN-SUFFIX,notion.so
+  # Jasper
+  - DOMAIN-SUFFIX,jasper.ai
+  # Copy.ai
+  - DOMAIN-SUFFIX,copy.ai
+  # Writesonic
+  - DOMAIN-SUFFIX,writesonic.com
+  # Synthesia
+  - DOMAIN-SUFFIX,synthesia.io
+  # ElevenLabs
+  - DOMAIN-SUFFIX,elevenlabs.io
+  # Pika
+  - DOMAIN-SUFFIX,pika.art
+  # Suno
+  - DOMAIN-SUFFIX,suno.com
+  # Udio
+  - DOMAIN-SUFFIX,udio.com
+  # Ideogram
+  - DOMAIN-SUFFIX,ideogram.ai
+  # Flux / Black Forest Labs
+  - DOMAIN-SUFFIX,blackforestlabs.ai
+  # Luma AI
+  - DOMAIN-SUFFIX,lumalabs.ai
+  # Kling AI
+  - DOMAIN-SUFFIX,klingai.com
+  # Hailuo / MiniMax
+  - DOMAIN-SUFFIX,hailuoai.com
+  - DOMAIN-SUFFIX,minimax.chat
