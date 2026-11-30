@@ -1,0 +1,21 @@
+# 苹果服务规则（Clash / Mihomo 用）
+# 来源：人工整理的苹果服务域名
+# 用法（Mihomo rule-provider）：见 ai.yaml 同款格式，url 换成 apple.yaml
+# 规则中引用：RULE-SET,apple,🇯🇵 日本
+# 2026-11-30
+
+payload:
+  - DOMAIN-SUFFIX,apple.com
+  - DOMAIN-SUFFIX,icloud.com
+  - DOMAIN-SUFFIX,apple-cloudkit.com
+  - DOMAIN-SUFFIX,cdn-apple.com
+  - DOMAIN-SUFFIX,apple-dns.net
+  - DOMAIN-SUFFIX,appstore.com
+  - DOMAIN-SUFFIX,itunes.apple.com
+  - DOMAIN-SUFFIX,apps.apple.com
+  - DOMAIN-SUFFIX,mzstatic.com
+  - DOMAIN-SUFFIX,aaplimg.com
+  - DOMAIN-SUFFIX,apple.news
+  - DOMAIN-SUFFIX,applemusic.com
+  - DOMAIN-SUFFIX,music.apple.com
+  - DOMAIN-SUFFIX,tv.apple.com

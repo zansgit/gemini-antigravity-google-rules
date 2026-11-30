@@ -1,0 +1,15 @@
+# YouTube 专用规则（Clash / Mihomo 用）
+# 来源：人工整理的 YouTube 相关域名
+# 用法（Mihomo rule-provider）：见 ai.yaml 同款格式，url 换成 youtube.yaml
+# 规则中引用：RULE-SET,youtube,🇯🇵 日本
+# 2026-11-30
+
+payload:
+  - DOMAIN-SUFFIX,youtube.com
+  - DOMAIN-SUFFIX,youtu.be
+  - DOMAIN-SUFFIX,googlevideo.com
+  - DOMAIN-SUFFIX,ytimg.com
+  - DOMAIN-SUFFIX,youtube-nocookie.com
+  - DOMAIN-SUFFIX,yt.be
+  - DOMAIN-SUFFIX,youtube.googleapis.com
+  - DOMAIN-SUFFIX,music.youtube.com

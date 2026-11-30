@@ -1,0 +1,39 @@
+# 广告 / 追踪拦截规则（Clash / Mihomo 用）
+# 来源：人工整理的主流广告与追踪域名
+# 用法（Mihomo rule-provider）：见 ai.yaml 同款格式，url 换成 ads.yaml
+# 规则中引用：RULE-SET,ads,REJECT
+# 2026-11-30
+
+payload:
+  # Google 广告
+  - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,googlesyndication.com
+  - DOMAIN-SUFFIX,googleadservices.com
+  - DOMAIN-SUFFIX,googleads.g.doubleclick.net
+  - DOMAIN-SUFFIX,adservice.google.com
+  - DOMAIN-SUFFIX,pagead2.googlesyndication.com
+  # 常见广告平台
+  - DOMAIN-SUFFIX,adsrvr.org
+  - DOMAIN-SUFFIX,adnxs.com
+  - DOMAIN-SUFFIX,ads.yahoo.com
+  - DOMAIN-SUFFIX,advertising.apple.com
+  - DOMAIN-SUFFIX,ads.mopub.com
+  - DOMAIN-SUFFIX,adsdk.com
+  # 追踪 / 分析
+  - DOMAIN-SUFFIX,analytics.google.com
+  - DOMAIN-SUFFIX,googletagmanager.com
+  - DOMAIN-SUFFIX,googletagservices.com
+  - DOMAIN-SUFFIX,hotjar.com
+  - DOMAIN-SUFFIX,fullstory.com
+  - DOMAIN-SUFFIX,mixpanel.com
+  - DOMAIN-SUFFIX,segment.com
+  - DOMAIN-SUFFIX,amplitude.com
+  # 社交追踪
+  - DOMAIN-SUFFIX,connect.facebook.net
+  - DOMAIN-SUFFIX,facebook.com/tr
+  # 其他广告
+  - DOMAIN-SUFFIX,adcolony.com
+  - DOMAIN-SUFFIX,applovin.com
+  - DOMAIN-SUFFIX,unityads.unity3d.com
+  - DOMAIN-SUFFIX,chartboost.com
+  - DOMAIN-SUFFIX,flurry.com

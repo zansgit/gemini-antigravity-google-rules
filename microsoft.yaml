@@ -1,0 +1,27 @@
+# 微软服务规则（Clash / Mihomo 用）
+# 来源：人工整理的微软服务域名
+# 用法（Mihomo rule-provider）：见 ai.yaml 同款格式，url 换成 microsoft.yaml
+# 规则中引用：RULE-SET,microsoft,🇯🇵 日本
+# 2026-11-30
+
+payload:
+  - DOMAIN-SUFFIX,microsoft.com
+  - DOMAIN-SUFFIX,windows.com
+  - DOMAIN-SUFFIX,windowsupdate.com
+  - DOMAIN-SUFFIX,office.com
+  - DOMAIN-SUFFIX,office365.com
+  - DOMAIN-SUFFIX,outlook.com
+  - DOMAIN-SUFFIX,hotmail.com
+  - DOMAIN-SUFFIX,live.com
+  - DOMAIN-SUFFIX,msn.com
+  - DOMAIN-SUFFIX,bing.com
+  - DOMAIN-SUFFIX,azure.com
+  - DOMAIN-SUFFIX,visualstudio.com
+  - DOMAIN-SUFFIX,github.com
+  - DOMAIN-SUFFIX,githubusercontent.com
+  - DOMAIN-SUFFIX,onedrive.com
+  - DOMAIN-SUFFIX,sharepoint.com
+  - DOMAIN-SUFFIX,teams.microsoft.com
+  - DOMAIN-SUFFIX,skype.com
+  - DOMAIN-SUFFIX,xbox.com
+  - DOMAIN-SUFFIX,minecraft.net
